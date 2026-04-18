@@ -1,0 +1,1 @@
+# SafeNet-AI-Powered-Browser-Extension-for-Real-Time-Phishing-Site-Detection
